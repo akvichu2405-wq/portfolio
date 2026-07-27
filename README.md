@@ -392,7 +392,9 @@ nav ul{
 }
 ```
 ## OUTPUT
-
-
+![alt text](<Screenshot 2026-07-25 113859.png>)
+![alt text](<Screenshot 2026-07-25 113947.png>)
+![alt text](<Screenshot 2026-07-25 114002.png>)
+![alt text](<Screenshot 2026-07-25 114023.png>)
 ## RESULT
 The program for creating Portfolio using HTML and CSS is executed successfully.
